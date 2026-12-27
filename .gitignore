@@ -1,0 +1,12 @@
+# Rahasia & catatan password lokal
+.env
+*.secret
+*password*
+secrets.txt
+
+# File lokal / sementara OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.tmp
+*.log
